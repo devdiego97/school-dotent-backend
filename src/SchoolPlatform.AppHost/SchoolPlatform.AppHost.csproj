@@ -1,0 +1,20 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.3.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>9ffca0b4-7cc6-4f94-84db-0f25e0952ff2</UserSecretsId>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.4.6" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\SchoolPlatform.Api\SchoolPlatform.Api.csproj" />
+		<ProjectReference Include="..\SchoolPlatform.Migrator\SchoolPlatform.Migrator.csproj" />
+	</ItemGroup>
+
+
+</Project>

@@ -1,0 +1,8 @@
+
+
+[] Criar novas entidades e camadas[
+[] criar relacionamentos
+[] criar validações
+[] criar mappings
+[] criar tests de unidade (cobertura 90%)
+[] criar testes de integração(cobertura 90%)

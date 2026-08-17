@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <File Path="txt" />
+    <Project Path="src/SchoolPlatform.Api/SchoolPlatform.Api.csproj" />
+    <Project Path="src/SchoolPlatform.AppHost/SchoolPlatform.AppHost.csproj" />
+    <Project Path="src/SchoolPlatform.Application/SchoolPlatform.Application.csproj" />
+    <Project Path="src/SchoolPlatform.Domain/SchoolPlatform.Domain.csproj" />
+    <Project Path="src/SchoolPlatform.FakeApi/SchoolPlatform.FakeApi.csproj" Id="0765b3de-1de2-405a-8696-481d4497df93" />
+    <Project Path="src/SchoolPlatform.Infrastructure/SchoolPlatform.Infrastructure.csproj" />
+    <Project Path="src/SchoolPlatform.Migrator/SchoolPlatform.Migrator.csproj" />
+    <Project Path="src/SchoolPlatform.ServiceDefaults/SchoolPlatform.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SchoolPlatform.IntegrationTests/SchoolPlatform.IntegrationTests.csproj" Id="7d569b24-150a-4643-b03d-0efb959958c3" />
+    <Project Path="tests/SchoolPlatform.UnitTests/SchoolPlatform.UnitTests.csproj" Id="b3fdc787-ad6d-4032-a93d-bb263fa585e7" />
+  </Folder>
+</Solution>

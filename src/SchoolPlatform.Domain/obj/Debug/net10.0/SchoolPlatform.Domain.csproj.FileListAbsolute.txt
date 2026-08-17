@@ -1,0 +1,12 @@
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\bin\Debug\net10.0\SchoolPlatform.Domain.deps.json
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\bin\Debug\net10.0\SchoolPlatform.Domain.dll
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\bin\Debug\net10.0\SchoolPlatform.Domain.pdb
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.AssemblyInfoInputs.cache
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.AssemblyInfo.cs
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.csproj.CoreCompileInputs.cache
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.sourcelink.json
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.dll
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\refint\SchoolPlatform.Domain.dll
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\SchoolPlatform.Domain.pdb
+C:\dev\fullstack\school-app\src\SchoolPlatform.Domain\obj\Debug\net10.0\ref\SchoolPlatform.Domain.dll

@@ -1,0 +1,13 @@
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\bin\Debug\net10.0\SchoolPlatform.ServiceDefaults.deps.json
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\bin\Debug\net10.0\SchoolPlatform.ServiceDefaults.dll
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\bin\Debug\net10.0\SchoolPlatform.ServiceDefaults.pdb
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.csproj.AssemblyReference.cache
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.AssemblyInfoInputs.cache
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.AssemblyInfo.cs
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.sourcelink.json
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.dll
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\refint\SchoolPlatform.ServiceDefaults.dll
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\SchoolPlatform.ServiceDefaults.pdb
+C:\dev\fullstack\school-app\src\SchoolPlatform.ServiceDefaults\obj\Debug\net10.0\ref\SchoolPlatform.ServiceDefaults.dll

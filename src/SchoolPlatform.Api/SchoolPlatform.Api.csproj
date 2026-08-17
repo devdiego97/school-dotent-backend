@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>a9faf119-9f1b-4875-8c36-34c8146db418</UserSecretsId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\SchoolPlatform.Application\SchoolPlatform.Application.csproj" />
+		<ProjectReference Include="..\SchoolPlatform.Domain\SchoolPlatform.Domain.csproj" />
+		<ProjectReference Include="..\SchoolPlatform.Infrastructure\SchoolPlatform.Infrastructure.csproj" />
+		<ProjectReference Include="..\SchoolPlatform.ServiceDefaults\SchoolPlatform.ServiceDefaults.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="Exceptions\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+	</ItemGroup>
+
+</Project>
