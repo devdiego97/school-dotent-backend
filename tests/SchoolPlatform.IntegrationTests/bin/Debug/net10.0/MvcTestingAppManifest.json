@@ -1,0 +1,7 @@
+{
+  "SchoolPlatform.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\dev\\fullstack\\school-app\\src\\SchoolPlatform.Api",
+  "SchoolPlatform.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\dev\\fullstack\\school-app\\src\\SchoolPlatform.Application",
+  "SchoolPlatform.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\dev\\fullstack\\school-app\\src\\SchoolPlatform.Domain",
+  "SchoolPlatform.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\dev\\fullstack\\school-app\\src\\SchoolPlatform.Infrastructure",
+  "SchoolPlatform.ServiceDefaults, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\dev\\fullstack\\school-app\\src\\SchoolPlatform.ServiceDefaults"
+}

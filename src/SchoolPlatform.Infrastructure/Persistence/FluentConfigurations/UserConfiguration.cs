@@ -53,16 +53,12 @@ namespace SchoolPlatform.Infrastructure.Persistence.FluentConfigurations
                 .HasDefaultValue(Role.Student)
                 .IsRequired();
 
-
-
             builder.HasIndex(x => x.Email).IsUnique();
             builder.HasIndex(x => x.Phone).IsUnique();
 
-            builder.HasOne(x => x.School)
-              .WithMany(x => x.Teachers)
-              .HasForeignKey(x => x.IdSchool)
-              .OnDelete(DeleteBehavior.Cascade);
+         
 
+         
 
 
 

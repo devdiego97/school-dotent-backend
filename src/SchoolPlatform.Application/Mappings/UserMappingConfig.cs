@@ -11,48 +11,9 @@ namespace SchoolPlatform.Application.Mappings
     {
         public void Register(TypeAdapterConfig config)
         {
-            config.NewConfig<User, CreateUserResponseDto>()
-            .MapWith(
-                src => new CreateUserResponseDto(
-                    src.Id,
-                   src.Name,
-                    src.Email,
-                    src.Password,
-                    src.Phone,
-                    src.Role
-                )
-             );
-
-            config.NewConfig<User, CreateUserRequestDto>()
-           .MapWith(
-               src => new CreateUserRequestDto(
-                  src.Name,
-                   src.Email,
-                   src.Password,
-                   src.Phone,
-                   src.Role
-               )
-            );
-
-
-            config.NewConfig<CreateUserRequestDto, User>()
-             .MapWith(
-                src => new User(
-                   src.name,
-                    src.email,
-                    src.password,
-                    null,
-                    src.phone,
-                   null,
-                   null,
-                   src.role
-
-               )
-            );
-
-
-
-
+            config.NewConfig<User, UserResponseDto>();
+            config.NewConfig<UserRequestCreateDto,User>();
+            config.NewConfig<UserRequestUpdateDto, User>().IgnoreNullValues(true);
         }
     }
 }

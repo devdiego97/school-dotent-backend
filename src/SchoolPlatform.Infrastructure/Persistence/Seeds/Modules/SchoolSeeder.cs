@@ -12,14 +12,28 @@ namespace SchoolPlatform.Infrastructure.Persistence.Seeds.Modules
 
         public static async Task SeedAsync(AppDbContext context)
         {
+            var admins = await context.Users
+            .Where(x =>
+                x.Email == "iagogomessouza97@gmail.com" ||
+                x.Email == "juliagomesmendes97@gmail.com")
+            .ToListAsync();
 
-            var admin = await context.Users.SingleOrDefaultAsync(x => x.Email == "iagogomessouza97@gmail.com");
-            var admin2 = await context.Users.SingleOrDefaultAsync(x => x.Email == "juliagomesmendes97@gmail.com");
+            if (admins.Count != 2)
+            {
+                throw new InvalidOperationException(
+                    "Os usuários administradores necessários para o seed não foram encontrados."
+                );
+            }
+
+            var admin = admins.Single(x => x.Email == "iagogomessouza97@gmail.com");
+            var admin2 = admins.Single(x => x.Email == "juliagomesmendes97@gmail.com");
+
+            
 
 
             var schools = new List<School>
             {
-                new School(admin!.Id,"FastEnglish",
+                new School(admin.Id,"FastEnglish",
                 """
                                 Na English School, acreditamos que aprender inglês vai muito além de memorizar palavras e regras gramaticais. Nosso objetivo é proporcionar uma experiência de aprendizado prática, dinâmica e alinhada às necessidades reais de cada aluno.
 
@@ -29,7 +43,7 @@ namespace SchoolPlatform.Infrastructure.Persistence.Seeds.Modules
 
                 Aprenda inglês. Supere seus limites. Conquiste novas oportunidades.
                 ""","fastenglishn@gmail.com","11986756664","#464B71","#DF301C",""),
-                new School(admin2!.Id,"HouseTheEnglish",
+                new School(admin2.Id,"HouseTheEnglish",
                 """
                                 Na HouseTheEnglish School, acreditamos que aprender inglês vai muito além de memorizar palavras e regras gramaticais. Nosso objetivo é proporcionar uma experiência de aprendizado prática, dinâmica e alinhada às necessidades reais de cada aluno.
 

@@ -46,7 +46,7 @@ namespace SchoolPlatform.Api.Controllers
         [ProducesResponseType(StatusCodes.Status201Created)]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
         [HttpPost]
-        public async Task<IActionResult> AddUser([FromBody] CreateUserRequestDto dto)
+        public async Task<IActionResult> AddUser([FromBody] UserRequestCreateDto dto)
         {
             if (!ModelState.IsValid)
                 return BadRequest(ModelState);

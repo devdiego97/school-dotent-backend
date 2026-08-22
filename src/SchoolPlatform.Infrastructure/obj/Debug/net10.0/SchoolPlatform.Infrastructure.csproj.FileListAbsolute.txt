@@ -1,4 +1,5 @@
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\bin\Debug\net10.0\SchoolPlatform.Infrastructure.deps.json
+C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\bin\Debug\net10.0\SchoolPlatform.Infrastructure.runtimeconfig.json
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\bin\Debug\net10.0\SchoolPlatform.Infrastructure.dll
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\bin\Debug\net10.0\SchoolPlatform.Infrastructure.pdb
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\bin\Debug\net10.0\SchoolPlatform.Domain.dll
@@ -13,6 +14,5 @@ C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\SchoolPlatform.Infrastructure.dll
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\refint\SchoolPlatform.Infrastructure.dll
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\SchoolPlatform.Infrastructure.pdb
-C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\ref\SchoolPlatform.Infrastructure.dll
-C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\bin\Debug\net10.0\SchoolPlatform.Infrastructure.runtimeconfig.json
 C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\SchoolPlatform.Infrastructure.genruntimeconfig.cache
+C:\dev\fullstack\school-app\src\SchoolPlatform.Infrastructure\obj\Debug\net10.0\ref\SchoolPlatform.Infrastructure.dll

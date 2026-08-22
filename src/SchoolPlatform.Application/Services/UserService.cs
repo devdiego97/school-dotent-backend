@@ -26,11 +26,11 @@ namespace SchoolPlatform.Application.Services
             _mapper = mapper;
         }
 
-        public async Task<CreateUserResponseDto?> AddUserAsync(CreateUserRequestDto dto)
+        public async Task<UserResponseDto?> AddUserAsync(UserRequestCreateDto dto)
         {
             var user = _mapper.Map<User>(dto);
             await _repo.AddAsync(user);
-            return _mapper.Map<CreateUserResponseDto>(user);
+            return _mapper.Map<UserResponseDto>(user);
         }
 
         public async Task DeleteUserAsync(Guid id)
@@ -41,17 +41,17 @@ namespace SchoolPlatform.Application.Services
 
         }
 
-        public async Task<List<CreateUserResponseDto>> GetListAsync()
+        public async Task<List<UserResponseDto>> GetListAsync()
         {
             var list = await _repo.ListAsync();
-            var data = _mapper.Map<List<CreateUserResponseDto>>(list);
+            var data = _mapper.Map<List<UserResponseDto>>(list);
             return data;
         }
 
-        public async Task<CreateUserResponseDto?> getUserIdAsync(Guid id)
+        public async Task<UserResponseDto?> getUserIdAsync(Guid id)
         {
             var user = await _repo.FindIdAsync(id) ?? throw new NotFoundException("usuario com id informado não existe");
-            return user != null ? _mapper.Map<CreateUserResponseDto>(user) : null;
+            return user != null ? _mapper.Map<UserResponseDto>(user) : null;
         }
     }
 }

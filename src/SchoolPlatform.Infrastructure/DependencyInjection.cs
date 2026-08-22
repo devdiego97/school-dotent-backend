@@ -28,6 +28,7 @@ namespace SchoolPlatform.Infrastructure
 
             //services.Configure<BrasilApiOptions>(configuration.GetSection(""));
             services.AddScoped<IUserRepository, UserRepository>();
+            services.AddScoped<ISchoolRepository,SchoolRepository>();
             services.AddScoped<IDatabaseInitializer, DatabaseInitializer>();
             return services;
         }

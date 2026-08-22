@@ -197,8 +197,8 @@ namespace SchoolPlatform.Infrastructure.Migrations
 
                     b.Property<string>("About")
                         .IsRequired()
-                        .HasMaxLength(700)
-                        .HasColumnType("varchar(700)")
+                        .HasMaxLength(2700)
+                        .HasColumnType("varchar(2700)")
                         .HasColumnName("about");
 
                     b.Property<string>("ColorPrimary")
@@ -219,7 +219,9 @@ namespace SchoolPlatform.Infrastructure.Migrations
 
                     b.Property<string>("Email")
                         .IsRequired()
-                        .HasColumnType("text");
+                        .HasMaxLength(254)
+                        .HasColumnType("varchar(254)")
+                        .HasColumnName("email");
 
                     b.Property<Guid>("IdAdmin")
                         .HasColumnType("uuid")
@@ -239,13 +241,18 @@ namespace SchoolPlatform.Infrastructure.Migrations
 
                     b.Property<string>("Phone")
                         .IsRequired()
-                        .HasColumnType("text");
+                        .HasMaxLength(11)
+                        .HasColumnType("varchar(11)")
+                        .HasColumnName("phone");
 
                     b.Property<DateTimeOffset>("UpdatedAt")
                         .HasColumnType("timestamp with time zone")
                         .HasColumnName("updated_at");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("IdAdmin")
+                        .IsUnique();
 
                     b.ToTable("schools", (string)null);
                 });
@@ -303,6 +310,9 @@ namespace SchoolPlatform.Infrastructure.Migrations
                     b.Property<Guid?>("SchoolId")
                         .HasColumnType("uuid");
 
+                    b.Property<Guid?>("SchoolId1")
+                        .HasColumnType("uuid");
+
                     b.Property<DateTimeOffset>("UpdatedAt")
                         .HasColumnType("timestamp with time zone")
                         .HasColumnName("updated_at");
@@ -318,6 +328,8 @@ namespace SchoolPlatform.Infrastructure.Migrations
                         .IsUnique();
 
                     b.HasIndex("SchoolId");
+
+                    b.HasIndex("SchoolId1");
 
                     b.ToTable("users", (string)null);
                 });
@@ -374,16 +386,31 @@ namespace SchoolPlatform.Infrastructure.Migrations
                     b.Navigation("Course");
                 });
 
+            modelBuilder.Entity("SchoolPlatform.Domain.Entities.School", b =>
+                {
+                    b.HasOne("SchoolPlatform.Domain.Entities.User", "Admin")
+                        .WithOne()
+                        .HasForeignKey("SchoolPlatform.Domain.Entities.School", "IdAdmin")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Admin");
+                });
+
             modelBuilder.Entity("SchoolPlatform.Domain.Entities.User", b =>
                 {
                     b.HasOne("SchoolPlatform.Domain.Entities.School", "School")
-                        .WithMany("Teachers")
+                        .WithMany()
                         .HasForeignKey("IdSchool")
                         .OnDelete(DeleteBehavior.Cascade);
 
                     b.HasOne("SchoolPlatform.Domain.Entities.School", null)
                         .WithMany("Students")
                         .HasForeignKey("SchoolId");
+
+                    b.HasOne("SchoolPlatform.Domain.Entities.School", null)
+                        .WithMany("Teachers")
+                        .HasForeignKey("SchoolId1");
 
                     b.Navigation("School");
                 });

@@ -13,6 +13,7 @@ namespace SchoolPlatform.Application.Mappings
             config.Default.IgnoreNullValues(true);
 
             new UserMappingConfig().Register(config);
+            new SchoolMapping().Register(config);
         }
     }
 }

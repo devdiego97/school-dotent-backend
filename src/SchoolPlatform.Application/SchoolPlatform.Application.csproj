@@ -6,6 +6,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="DTOS\UserDTOs\UserRequestCreateDto.cs" />
+  </ItemGroup>
+
 	<ItemGroup>
 		<PackageReference Include="FluentValidation" Version="12.1.1" />
 		<PackageReference Include="Mapster" Version="10.0.7" />
@@ -14,10 +18,6 @@
 	
   <ItemGroup>
     <ProjectReference Include="..\SchoolPlatform.Domain\SchoolPlatform.Domain.csproj" />
-  </ItemGroup>
-	
-  <ItemGroup>
-    <Folder Include="Validators\NewFolder\" />
   </ItemGroup>
 
 </Project>

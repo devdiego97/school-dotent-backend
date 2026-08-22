@@ -6,16 +6,16 @@ using System.Text;
 
 namespace SchoolPlatform.Application.Validators.UserValidators
 {
-   public class UserResponseValidator:AbstractValidator<CreateUserResponseDto>
+   public class UserResponseValidator:AbstractValidator<UserResponseDto>
     {
         public UserResponseValidator()
         {
-            RuleFor(x => x.id).NotEmpty().WithMessage("Id is required.");
-            RuleFor(x => x.name).NotEmpty().WithMessage("Nome é obrigatório");
-            RuleFor(x => x.phone).NotEmpty().WithMessage("Telefone  é opcional");
-            RuleFor(x => x.password).Empty().WithMessage("Senha  é obrigatório");
-            RuleFor(x => x.email).NotEmpty().EmailAddress().WithMessage("Um email valido é obrigatório.");
-            RuleFor(x => x.role).NotEmpty().IsInEnum().WithMessage("Role is required.");
+            RuleFor(x => x.Id).NotEmpty().WithMessage("Id is required.");
+            RuleFor(x => x.Name).NotEmpty().WithMessage("Nome é obrigatório");
+            RuleFor(x => x.Phone).NotEmpty().WithMessage("Telefone  é opcional");
+            RuleFor(x => x.Password).Empty().WithMessage("Senha  é obrigatório");
+            RuleFor(x => x.Email).NotEmpty().EmailAddress().WithMessage("Um email valido é obrigatório.");
+            RuleFor(x => x.Role).NotEmpty().IsInEnum().WithMessage("Role is required.");
         }
     }
 }

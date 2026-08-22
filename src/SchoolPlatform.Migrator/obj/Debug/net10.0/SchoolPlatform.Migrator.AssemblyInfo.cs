@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchoolPlatform.Migrator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77684d7c799e6ada91186b99e607834d59a2f2a7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3fdeefb36b484f16fed5507eebb0ec5e38c321ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchoolPlatform.Migrator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchoolPlatform.Migrator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

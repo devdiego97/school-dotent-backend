@@ -14,6 +14,7 @@ namespace SchoolPlatform.Domain.Entities
         public string ColorPrimary { get; private set; } = string.Empty;
         public string ColorSecondary { get; private set; } = string.Empty;
         public string? LogoUrl { get; private set; } = string.Empty;
+        public User Admin { get; private set; }
         public ICollection<Course> Courses { get; private set; } = new List<Course>();
         public ICollection<User> Students { get; private set; } = new List<User>();
         public ICollection<User> Teachers { get; private set; } = new List<User>();

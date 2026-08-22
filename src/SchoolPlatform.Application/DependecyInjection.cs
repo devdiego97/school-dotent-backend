@@ -14,6 +14,7 @@ namespace SchoolPlatform.Application
         {
             services.AddScoped<IMapper, ServiceMapper>();
             services.AddScoped<IUserService, UserService>();
+            services.AddScoped<ISchoolService, SchoolService>();
 
             return services;
         }
